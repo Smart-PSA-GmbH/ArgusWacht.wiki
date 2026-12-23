@@ -1,0 +1,1 @@
+[Handbuch](https://github.com/Smart-PSA-GmbH/ArgusWacht/wiki/Home) · [Quellcode](https://github.com/Smart-PSA-GmbH/ArgusWacht) · [MIT-Lizenz](https://github.com/Smart-PSA-GmbH/ArgusWacht/blob/main/LICENSE) · © 2026 Smart PSA GmbH
